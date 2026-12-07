@@ -1,0 +1,48 @@
+config=SpeedrunTools
+bool|TimerEnabled|Show in-game timer|true||Show MM:SS:mmm while playing.
+bool|ShowEndTimer|Show final time|true||Show final time in End and Over.
+bool|RunInfo|Run info button|true||Optional details on final screen.
+choice|TimerPosition|Timer position|TopRight|TopLeft,TopRight,BottomLeft|Native HUD anchor.
+int|TimerSize|Timer size|32|14,60,1|Size relative to 720p.
+float|TimerOpacity|Timer opacity|1|0.1,1,0.05|In-game timer opacity.
+bool|ShowSeed|Show seed in HUD|true||Display current seed.
+bool|RestartEnabled|Quick restart|true||Reload the complete Game scene.
+key|RestartKey|Restart key|R||Quick restart hotkey.
+bool|DirectRestart|Restart from End / Over|true||Allow hotkey on final screens.
+bool|KeepSeed|Keep seed on restart|true||Replaying a known random seed becomes Set Seed.
+bool|SeedGeneration|Seeded generation|true||Deterministic sack selection.
+text|CustomSeed|Custom seed|||Empty means random. Unsigned 32-bit integer.
+bool|FullSeedControl|Seed eyes keys monster start|true||Also seed eye positions, key and starting monster position.
+bool|DeveloperMode|Developer mode|false||Unranked location inspection.
+bool|SpawnAllSacks|Spawn every sack in dev|true||Activate all candidate sack positions in developer mode.
+bool|ShowSackIDs|Show sack IDs in dev|true||Native labels above sacks in developer mode.
+bool|ShowKeyIDs|Show key spawn IDs in dev|true||Show all candidate key locations.
+bool|ShowMonsterIDs|Show monster spawn IDs in dev|true||Show all candidate monster start positions.
+int|HudInfoSize|Seed and try text size|20|12,40,1|Lower left HUD text size.
+int|LabelSize|Sack label size|20|10,48,1|Native label height.
+float|LabelDistance|Sack label distance|20|2,100,1|Maximum visible depth.
+bool|LabelOcclusion|Hide labels behind walls|true||Line-of-sight test for developer labels.
+bool|DevDisableMonster|Freeze monster in developer|true||Disable pathing and attacks in developer mode.
+bool|SeedFinder|Seed finder menu|true||Enable finder in main menu.
+text|SearchStart|Search start seed|0||First unsigned 32-bit seed to check.
+text|SearchLimit|Seeds to check (1-100000000)|1000000||Bounded background search; wraps at uint max.
+int|MaxResults|Maximum search results|10|1,100,1|Keep the best N matching seeds.
+bool|RankResults|Rank by preferred points|true||Search full limit and rank matches; otherwise stop at N.
+bool|PersonalBest|Track personal bests|true||Six categories, default rules only.
+bool|Splits|Record sack splits|true||Timestamp each sack collection.
+bool|ShowSplitDelta|Show split delta|true||Compare with the best run in the current category.
+bool|History|Save run history|true||Save deaths, restarts and completed runs.
+bool|PracticeMode|Practice mode|false||Unranked practice settings.
+bool|Invincible|Practice invincibility|true||Prevent Girl.Update attack logic.
+bool|InfiniteStamina|Practice infinite stamina|true||Restore stamina after speed calculation.
+bool|DisableMonster|Practice freeze monster|false||Disable AI movement and attacks.
+bool|RestartCounter|Show attempt counter|true||Show attempts in the HUD.
+bool|RunValidation|Validate records|true||Unvalidated runs cannot become personal bests.
+bool|RejectOtherMods|Check other loaded mods|true||Unknown loaded mods invalidate PBs; disabling this check also un-ranks runs.
+bool|CountPause|Count pause and map time|true||Default real-time rule.
+bool|CountEyeView|Count eye-view time|true||Default real-time rule.
+bool|CountLoading|Include scene loading|false||Count from known scene-load request; unranked alternate rule.
+bool|StartOnMovement|Start on first movement|false||Alternate unranked timer rule.
+bool|SeedPreview|Seed preview menu|true||Show selected sack IDs for a seed.
+bool|SeedFavorites|Seed favorites|true||Save and use named seeds and comments.
+bool|SeedExportImport|Seed export and import|true||Enable file exchange controls.

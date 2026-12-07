@@ -1,0 +1,7 @@
+name=Eyes Speedrun Tools
+version=1.0.3
+author=Kibokit
+description=Speedrun timer, seeded generation, seed finder, practice, splits, history and personal bests. Preview build.
+api=0.2.0
+depends=EyesModAPIBootstrap.dll>=0.2.0
+order=200
